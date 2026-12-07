@@ -8,14 +8,27 @@
   <meta name="description"
     content="Portfolio of Bojan Božović - Quantitative Game Systems Architect, specializing in mathematical modeling, game design, and player engagement" />
   <meta name="author" content="Bojan Božović" />
+  <meta name="theme-color" content="#124063" />
+
+  <!-- Social share previews -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://bojanbozovic.com/" />
+  <meta property="og:title" content="Bojan Božović - Quantitative Game Systems Architect" />
+  <meta property="og:description"
+    content="Game developer and designer: browser strategy games, game AI, Unity mobile titles and mathematical game systems." />
+  <meta property="og:image" content="https://bojanbozovic.com/assets/images/flip-tap.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
 
   <!-- Dynamic Favicon -->
   <link rel="icon" type="image/png" href="assets/images/haxbo.png" id="favicon" />
 
   <!-- Bootstrap core CSS -->
   <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-  <!-- Additional CSS Files -->
-  <link href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900&display=swap" rel="stylesheet" />
+  <!-- Fonts: Inter (headings) + Outfit (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800&family=Outfit:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
   <link rel="stylesheet" href="assets/css/fontawesome.css" />
   <link rel="stylesheet" href="assets/css/tooplate-style.css" />
 
@@ -181,7 +194,7 @@
                     data-sr="Pogledaj GitHub">View GitHub</a>
                 </div>
                 <div class="white-button">
-                  <a href="https://youtube.com/shorts/KpQy7amfTac?si=iSO5LrwWfoCLsKpN" target="_blank" data-en="Latest Project Demo"
+                  <a href="https://bojanbozovic.com/flip-tap/" target="_blank" data-en="Latest Project Demo"
                     data-sr="Demo najnovijeg projekta">Latest Project Demo</a>
                 </div>
               </div>
@@ -509,281 +522,495 @@
             personal projects showcasing game development skills</span>
         </div>
 
-        <!-- Build Order -->
-        <div class="project-card reveal-card">
-          <h4><i class="fa fa-terminal"></i> Build Order</h4>
-          <div class="card-mini-stats">
-            <div class="stat-pill">
-              <i class="fa fa-gamepad"></i>
-              <strong>Strategy Game</strong> <span data-en="Perfect Information" data-sr="Savršena informacija">Perfect
-                Information</span>
-            </div>
-            <div class="stat-pill">
-              <i class="fa fa-code"></i>
-              <strong>Python</strong> <span data-en="Console Game" data-sr="Konzolna igra">Console Game</span>
-            </div>
-          </div>
-          <p data-en="A console-based Python implementation of a perfect-information strategy game with a 2-player mode available locally or vs AI. Features zero RNG and complex resource management."
-            data-sr="Konzolna Python implementacija strateške igre sa savršenim informacijama sa režimom za 2 igrača dostupnim lokalno ili protiv AI. Bez faktora sreće i uz složeno upravljanje resursima.">
-            A console-based Python implementation of a perfect-information strategy game with a 2-player mode available
-            locally or vs AI. Features zero RNG and complex resource management.</p>
-          <a href="#build-order-gallery" class="inline-gallery-link">
-            <i class="fa fa-image"></i>
-            <span data-en="View Project Gallery" data-sr="Pogledaj galeriju projekta">View Project Gallery</span>
-          </a>
-          <div class="tech-stack">
-            <span class="tech-badge">Python</span>
-            <span class="tech-badge" data-en="Game Engine Architecture" data-sr="Arhitektura game engine-a">Game Engine
-              Architecture</span>
-            <span class="tech-badge">Pyodide</span>
-          </div>
-          <div class="white-button" style="margin-top: 15px;">
-            <a href="https://bojanbozovic.com/Build-Order/web/" target="_blank" data-en="Play Demo"
-              data-sr="Igraj demo">Play Demo</a>
-          </div>
-        </div>
+        <div class="projects-grid">
 
-        <!-- Current Project -->
-        <div class="project-card reveal-card">
-          <h4><i class="fa fa-code"></i> Village Pillage</h4>
-          <div class="card-mini-stats">
-            <div class="stat-pill">
-              <i class="fa fa-refresh fa-spin"></i>
-              <strong>In Development</strong> <span data-en="Active Progress" data-sr="Aktivan rad">Active
-                Progress</span>
+          <!-- Flip Tap (featured) -->
+          <article class="project-card project-card--featured reveal-card">
+            <a class="project-thumb" href="assets/images/flip-tap.jpg" data-lightbox="projects"
+              data-title="Flip Tap: planning three moves against the CPU">
+              <img src="assets/images/flip-tap.jpg" alt="Flip Tap gameplay: planning three cards on a 3x5 grid"
+                loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h4><i class="fa fa-bolt"></i> Flip Tap <span class="latest-tag" data-en="Latest"
+                  data-sr="Najnovije">Latest</span></h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-microchip"></i>
+                  <strong>4</strong> <span data-en="CPU Difficulties" data-sr="Nivoa težine">CPU Difficulties</span>
+                </div>
+                <div class="stat-pill">
+                  <i class="fa fa-trophy"></i>
+                  <strong data-en="Tournament" data-sr="Turnir">Tournament</strong> <span
+                    data-en="+ Daily Challenge" data-sr="+ dnevni izazov">+ Daily Challenge</span>
+                </div>
+                <div class="stat-pill">
+                  <i class="fa fa-share-alt"></i>
+                  <strong data-en="Shareable" data-sr="Deljivi">Shareable</strong> <span data-en="Replays"
+                    data-sr="snimci partija">Replays</span>
+                </div>
+              </div>
+              <p data-en="A two-player card battle built around simultaneous planning: both players secretly pick three cards (move, guard, focus, attack...), then everything is revealed and resolved step by step on a 3×5 grid. Includes a tournament against 8 rivals, a daily challenge, hot-seat play and a Two-tap rule variant. The Expert CPU searches every legal plan against likely replies and adapts to your habits, all inside a Web Worker. Matches can be replayed and shared as links, and a hero creator lets players design their own fighter."
+                data-sr="Kartaška borba za dva igrača zasnovana na istovremenom planiranju: oba igrača tajno biraju tri karte (kretanje, odbrana, fokus, napad...), a zatim se sve otkriva i razrešava korak po korak na mreži 3×5. Sadrži turnir protiv 8 rivala, dnevni izazov, igru za dvoje na jednom uređaju i varijantu pravila Two-tap. Expert AI pretražuje sve legalne planove u odnosu na verovatne odgovore protivnika i prilagođava se tvojim navikama, sve unutar Web Worker-a. Partije se mogu ponovo pogledati i podeliti kao linkovi, a kreator heroja omogućava igračima da dizajniraju sopstvenog borca.">
+                A two-player card battle built around simultaneous planning: both players secretly pick three cards
+                (move, guard, focus, attack...), then everything is revealed and resolved step by step on a 3×5 grid.
+                Includes a tournament against 8 rivals, a daily challenge, hot-seat play and a Two-tap rule variant. The
+                Expert CPU searches every legal plan against likely replies and adapts to your habits, all inside a Web
+                Worker. Matches can be replayed and shared as links, and a hero creator lets players design their own
+                fighter.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">TypeScript</span>
+                <span class="tech-badge">Vite</span>
+                <span class="tech-badge">Web Workers</span>
+                <span class="tech-badge">Vitest</span>
+                <span class="tech-badge" data-en="Game AI" data-sr="AI za igre">Game AI</span>
+              </div>
+              <div class="project-actions">
+                <div class="white-button">
+                  <a href="https://bojanbozovic.com/flip-tap/" target="_blank" data-en="Play Demo"
+                    data-sr="Igraj demo">Play Demo</a>
+                </div>
+                <div class="white-button white-button--ghost">
+                  <a href="https://github.com/Bokan96/flip-tap" target="_blank" data-en="View on GitHub"
+                    data-sr="Pogledaj na GitHub-u">View on GitHub</a>
+                </div>
+              </div>
             </div>
-          </div>
-          <p data-en="Currently building a WebGL version of the strategic board game Village Pillage. Features intricate resource management and player vs player strategy. I've developed a custom AI bot that acts as an opponent and implemented online multiplayer functionality, joinable via room codes."
-            data-sr="Trenutno gradim WebGL verziju strateške društvene igre Village Pillage. Sadrži složeno upravljanje resursima i strategiju igrač protiv igrača. Razvio sam prilagođenog AI bota koji služi kao protivnik i implementirao online multiplayer funkcionalnost kojoj se pristupa preko kodova soba.">
-            Currently building a WebGL version of the strategic board game Village Pillage. Features intricate resource
-            management and player vs player strategy. I've developed a custom AI bot that acts as an opponent and
-            implemented online multiplayer functionality, joinable via room codes.</p>
-          <a href="#village-pillage-gallery" class="inline-gallery-link">
-            <i class="fa fa-image"></i>
-            <span data-en="View Project Gallery" data-sr="Pogledaj galeriju projekta">View Project Gallery</span>
-          </a>
-          <div class="tech-stack">
-            <span class="tech-badge">WebGL</span>
-            <span class="tech-badge">JavaScript</span>
-          </div>
-          <div class="white-button" style="margin-top: 15px;">
-            <a href="https://bokan96.github.io/VillagePillage/" target="_blank" data-en="Play Demo"
-              data-sr="Igraj demo">Play Demo</a>
-          </div>
-        </div>
+          </article>
 
-        <!-- Trifacto -->
-        <div class="project-card reveal-card">
-          <h4><i class="fa fa-android"></i> Trifacto</h4>
-          <div class="card-mini-stats">
-            <div class="stat-pill">
-              <i class="fa fa-refresh fa-spin"></i>
-              <strong>In Development</strong> <span data-en="Active Progress" data-sr="Aktivan rad">Active
-                Progress</span>
+          <!-- Vassal -->
+          <article class="project-card reveal-card">
+            <a class="project-thumb" href="assets/images/vassal.jpg" data-lightbox="projects"
+              data-title="Vassal: competing for nine noble houses">
+              <img src="assets/images/vassal.jpg" alt="Vassal gameplay: cards played at noble houses" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h4><i class="fa fa-shield"></i> Vassal</h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-flag"></i>
+                  <strong>9</strong> <span data-en="Noble Houses" data-sr="plemićkih kuća">Noble Houses</span>
+                </div>
+                <div class="stat-pill">
+                  <i class="fa fa-microchip"></i>
+                  <strong>3</strong> <span data-en="AI Difficulties" data-sr="nivoa težine">AI Difficulties</span>
+                </div>
+              </div>
+              <p data-en="A tactical card game for a standard deck in the spirit of Battle Line. Players compete for nine noble houses by building three-card alliances, ranked from three of a kind down to mixed cards; win any five houses, or three adjacent ones. A house is claimed early as soon as the board proves it can no longer be beaten. Play the computer on three difficulty levels or a friend on the same device, with optional jokers, a tutorial and an English/Serbian UI."
+                data-sr="Taktička kartaška igra sa standardnim špilom, u duhu igre Battle Line. Igrači se bore za devet plemićkih kuća gradeći saveze od tri karte, rangirane od tri iste do mešanih karata; pobeđuje ko osvoji bilo kojih pet kuća ili tri susedne. Kuća se osvaja odmah čim tabla pokaže da protivnik više ne može da je preuzme. Igra se protiv računara na tri nivoa težine ili protiv prijatelja na istom uređaju, uz opcione džokere, tutorijal i interfejs na srpskom i engleskom.">
+                A tactical card game for a standard deck in the spirit of Battle Line. Players compete for nine noble
+                houses by building three-card alliances, ranked from three of a kind down to mixed cards; win any five
+                houses, or three adjacent ones. A house is claimed early as soon as the board proves it can no longer be
+                beaten. Play the computer on three difficulty levels or a friend on the same device, with optional
+                jokers, a tutorial and an English/Serbian UI.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">TypeScript</span>
+                <span class="tech-badge">Vite</span>
+                <span class="tech-badge">Playwright</span>
+                <span class="tech-badge" data-en="Game AI" data-sr="AI za igre">Game AI</span>
+              </div>
+              <div class="project-actions">
+                <div class="white-button">
+                  <a href="https://bojanbozovic.com/vassal/" target="_blank" data-en="Play Demo"
+                    data-sr="Igraj demo">Play Demo</a>
+                </div>
+                <div class="white-button white-button--ghost">
+                  <a href="https://github.com/Bokan96/vassal" target="_blank" data-en="View on GitHub"
+                    data-sr="Pogledaj na GitHub-u">View on GitHub</a>
+                </div>
+              </div>
             </div>
-          </div>
-          <p data-en="A digital adaptation of an original physical board game designed by myself. The project represents a full evolution of game design, transitioning from hand-drawn paper prototypes to laminated physical cards, and finally to a polished Android implementation. Inspired by tactical depth, it offers a competitive 2-player area-control experience."
-            data-sr="Digitalna adaptacija originalne društvene igre koju sam sam dizajnirao. Projekat predstavlja punu evoluciju dizajna igre, prelazeći sa ručno crtanih papirnih prototipova na laminirane fizičke karte i konačno na ispoliranu Android implementaciju. Inspirisana taktičkom dubinom, nudi takmičarsko iskustvo kontrole zona za 2 igrača.">
-            A digital adaptation of an original physical board game designed by myself. The project represents a full
-            evolution of game design, transitioning from hand-drawn paper prototypes to laminated physical cards, and
-            finally to a polished Android implementation. Inspired by tactical depth, it offers a
-            competitive 2-player area-control experience.</p>
-          <a href="#trifacto-gallery" class="inline-gallery-link">
-            <i class="fa fa-image"></i>
-            <span data-en="View Project Gallery" data-sr="Pogledaj galeriju projekta">View Project Gallery</span>
-          </a>
-          <div class="tech-stack">
-            <span class="tech-badge">Android</span>
-            <span class="tech-badge">Kotlin</span>
-          </div>
-          <div class="white-button" style="margin-top: 15px;">
-            <a href="https://www.youtube.com/watch?v=KzJlu7ZtGeY" target="_blank" data-en="Watch Demo"
-              data-sr="Pogledaj demo">Watch Demo</a>
-          </div>
-        </div>
+          </article>
 
-        <!-- Match-3 Games -->
-        <div class="project-card reveal-card">
-          <h4><i class="fa fa-puzzle-piece"></i> <span data-en="Top 10 Match-3 Titles" data-sr="Top 10 Match-3 igre">Top 10
-              Match-3 Titles</span></h4>
-          <div class="card-mini-stats">
-            <div class="stat-pill">
-              <i class="fa fa-trophy"></i>
-              <strong>Top 10</strong> <span data-en="Grossing" data-sr="Po zaradi">Grossing</span>
+          <!-- Untangle -->
+          <article class="project-card reveal-card">
+            <a class="project-thumb" href="assets/images/untangle.jpg" data-lightbox="projects"
+              data-title="Untangle: drag the dots until no lines cross">
+              <img src="assets/images/untangle.jpg" alt="Untangle puzzle: a tangled planar graph" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h4><i class="fa fa-share-alt"></i> Untangle</h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-check-circle"></i>
+                  <strong data-en="Always" data-sr="Uvek">Always</strong> <span data-en="Solvable"
+                    data-sr="rešivo">Solvable</span>
+                </div>
+                <div class="stat-pill">
+                  <i class="fa fa-hand-pointer-o"></i>
+                  <strong data-en="Touch" data-sr="Dodir">Touch</strong> <span data-en="& Desktop"
+                    data-sr="i desktop">& Desktop</span>
+                </div>
+              </div>
+              <p data-en="A graph puzzle based on the classic Planarity game: drag the dots until no two lines cross. Every puzzle is generated from a planar graph, so it can always be solved, and each level adds one more dot. Crossings are counted live while you drag, using an orientation-based segment intersection test. Works with mouse, touch and pen, tracks moves and time, and is built in plain HTML, CSS and JavaScript with no dependencies."
+                data-sr="Grafovska zagonetka zasnovana na klasičnoj igri Planarity: pomeraj tačke dok se nijedne dve linije ne seku. Svaka zagonetka je generisana iz planarnog grafa, pa je uvek rešiva, a svaki nivo dodaje još jednu tačku. Preseci se broje uživo dok vučeš tačku, pomoću testa preseka duži zasnovanog na orijentaciji. Radi sa mišem, dodirom i olovkom, prati poteze i vreme, i napravljena je u čistom HTML-u, CSS-u i JavaScript-u bez zavisnosti.">
+                A graph puzzle based on the classic Planarity game: drag the dots until no two lines cross. Every puzzle
+                is generated from a planar graph, so it can always be solved, and each level adds one more dot. Crossings
+                are counted live while you drag, using an orientation-based segment intersection test. Works with mouse,
+                touch and pen, tracks moves and time, and is built in plain HTML, CSS and JavaScript with no
+                dependencies.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">SVG</span>
+                <span class="tech-badge" data-en="Computational Geometry"
+                  data-sr="Računarska geometrija">Computational Geometry</span>
+              </div>
+              <div class="project-actions">
+                <div class="white-button">
+                  <a href="https://bojanbozovic.com/untangle/" target="_blank" data-en="Play Demo"
+                    data-sr="Igraj demo">Play Demo</a>
+                </div>
+                <div class="white-button white-button--ghost">
+                  <a href="https://github.com/Bokan96/untangle" target="_blank" data-en="View on GitHub"
+                    data-sr="Pogledaj na GitHub-u">View on GitHub</a>
+                </div>
+              </div>
             </div>
-            <div class="stat-pill">
-              <i class="fa fa-gamepad"></i>
-              <strong>Multiple</strong> <span data-en="Titles" data-sr="Naslova">Titles</span>
-            </div>
-          </div>
-          <p data-en="Worked on several Match-3 games that reached high-ranking status on the Play Store. These projects were built in Unity, where I focused on blending complex puzzle logic with smooth meta-game systems. By analyzing playtester feedback and player analytics, I constantly iterated on the mechanics and designed new minigames to keep the gameplay fresh and engaging."
-            data-sr="Radio na nekoliko Match-3 igara koje su ušle u sam vrh po zaradi na Play Store-u. Projekti su rađeni u Unity engine-u, gde sam se fokusirao na spajanje složene puzzle logike sa meta-sistemima. Na osnovu povratnih informacija testera i analitike, stalno sam unapređivao mehanike i dizajnirao nove mini-igre kako bi gameplay ostao zanimljiv.">
-            Worked on several Match-3 games that reached high-ranking status on the Play Store. These projects were
-            built in Unity, where I focused on blending complex puzzle logic with smooth meta-game systems. By analyzing
-            playtester feedback and player analytics, I constantly iterated on the mechanics and designed new minigames
-            to keep the gameplay fresh and engaging.</p>
-          <div class="tech-stack">
-            <span class="tech-badge">Unity</span>
-            <span class="tech-badge">C#</span>
-            <span class="tech-badge" data-en="Analytics-Driven Iteration"
-              data-sr="Iteracija bazirana na analitici">Analytics-Driven Iteration</span>
-            <span class="tech-badge" data-en="Mini-game Design" data-sr="Dizajn mini-igara">Mini-game Design</span>
-          </div>
-        </div>
+          </article>
 
-        <!-- HaxBo -->
-        <div class="project-card reveal-card">
-          <h4><i class="fa fa-futbol-o"></i> HaxBo - Multiplayer Football Mod</h4>
-          <div class="card-mini-stats">
-            <div class="stat-pill">
-              <i class="fa fa-users"></i>
-              <strong>1,300+</strong> <span data-en="Registered Players" data-sr="Registrovanih igrača">Registered
-                Players</span>
+          <!-- Build Order -->
+          <article class="project-card reveal-card">
+            <a class="project-thumb" href="assets/images/build-order.jpg" data-lightbox="projects"
+              data-title="Build Order: a 2-player strategy game about timing, resource management, and breaking defenses.">
+              <img src="assets/images/build-order.jpg" alt="Build Order" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h4><i class="fa fa-terminal"></i> Build Order</h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-gamepad"></i>
+                  <strong>Strategy Game</strong> <span data-en="Perfect Information"
+                    data-sr="Savršena informacija">Perfect Information</span>
+                </div>
+                <div class="stat-pill">
+                  <i class="fa fa-code"></i>
+                  <strong>Python</strong> <span data-en="Console Game" data-sr="Konzolna igra">Console Game</span>
+                </div>
+              </div>
+              <p data-en="A console-based Python implementation of a perfect-information strategy game with a 2-player mode available locally or vs AI. Features zero RNG and complex resource management."
+                data-sr="Konzolna Python implementacija strateške igre sa savršenim informacijama sa režimom za 2 igrača dostupnim lokalno ili protiv AI. Bez faktora sreće i uz složeno upravljanje resursima.">
+                A console-based Python implementation of a perfect-information strategy game with a 2-player mode
+                available locally or vs AI. Features zero RNG and complex resource management.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">Python</span>
+                <span class="tech-badge" data-en="Game Engine Architecture" data-sr="Arhitektura game engine-a">Game
+                  Engine Architecture</span>
+                <span class="tech-badge">Pyodide</span>
+              </div>
+              <div class="project-actions">
+                <div class="white-button">
+                  <a href="https://bojanbozovic.com/Build-Order/web/" target="_blank" data-en="Play Demo"
+                    data-sr="Igraj demo">Play Demo</a>
+                </div>
+              </div>
             </div>
-            <div class="stat-pill">
-              <i class="fa fa-line-chart"></i>
-              <strong>50+</strong> <span data-en="Daily Peak" data-sr="Dnevni vrhunac">Daily Peak</span>
-            </div>
-          </div>
-          <p data-en="Drawing from my background as a professional football player, I developed HaxBo - a comprehensive JavaScript script that modifies the original HaxBall game. It features a custom competitive environment with a solid active player base and high server uptime. I designed and implemented the entire in-game economy, including gambling mechanics, currency systems, and player statistics tracking."
-            data-sr="Inspirisan svojim iskustvom profesionalnog fudbalera, razvio sam HaxBo - sveobuhvatnu JavaScript skriptu koja modifikuje originalnu igru HaxBall. Sadrži prilagođeno takmičarsko okruženje sa velikim brojem aktivnih igrača i stalnim radom servera. Dizajnirao sam i implementirao kompletnu ekonomiju u igri, uključujući mehanike kockanja, sisteme valute i praćenje statistike igrača.">
-            Drawing from my background as a professional football player, I developed HaxBo - a comprehensive JavaScript
-            script that modifies the original HaxBall game. It features a custom competitive environment with a solid
-            active
-            player base and high server uptime. I designed and implemented the entire in-game economy, including
-            gambling mechanics, currency systems, and player statistics tracking.</p>
-          <div class="tech-stack">
-            <span class="tech-badge">JavaScript</span>
-            <span class="tech-badge" data-en="Cloud Hosting (VPS)" data-sr="Cloud Hosting (VPS)">Cloud Hosting
-              (VPS)</span>
-            <span class="tech-badge" data-en="Economy Design" data-sr="Dizajn ekonomije">Economy Design</span>
-            <span class="tech-badge" data-en="Community Management" data-sr="Upravljanje zajednicom">Community
-              Management</span>
-          </div>
-        </div>
+          </article>
 
-        <!-- CS2D Mods -->
-        <div class="project-card reveal-card">
-          <h4><i class="fa fa-wrench"></i> <span data-en="CS2D Mods & Maps" data-sr="CS2D Modovi i mape">CS2D Mods &
-              Maps</span> <span class="verified-tag"><i class="fa fa-check-circle"></i> USGN Official</span></h4>
-          <div class="card-mini-stats">
-            <div class="stat-pill">
-              <i class="fa fa-download"></i>
-              <strong>1,000+</strong> <span data-en="Downloads" data-sr="Preuzimanja">Downloads</span>
+          <!-- Village Pillage -->
+          <article class="project-card reveal-card">
+            <a class="project-thumb" href="assets/images/villagePillageDemo.png" data-lightbox="projects"
+              data-title="Village Pillage: strategic resource management game in WebGL">
+              <img src="assets/images/villagePillageDemo.png" alt="Village Pillage" loading="lazy"
+                style="object-position: center 62%;" />
+            </a>
+            <div class="project-body">
+              <h4><i class="fa fa-code"></i> Village Pillage</h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-refresh fa-spin"></i>
+                  <strong>In Development</strong> <span data-en="Active Progress" data-sr="Aktivan rad">Active
+                    Progress</span>
+                </div>
+              </div>
+              <p data-en="Currently building a WebGL version of the strategic board game Village Pillage. Features intricate resource management and player vs player strategy. I've developed a custom AI bot that acts as an opponent and implemented online multiplayer functionality, joinable via room codes."
+                data-sr="Trenutno gradim WebGL verziju strateške društvene igre Village Pillage. Sadrži složeno upravljanje resursima i strategiju igrač protiv igrača. Razvio sam prilagođenog AI bota koji služi kao protivnik i implementirao online multiplayer funkcionalnost kojoj se pristupa preko kodova soba.">
+                Currently building a WebGL version of the strategic board game Village Pillage. Features intricate
+                resource management and player vs player strategy. I've developed a custom AI bot that acts as an
+                opponent and implemented online multiplayer functionality, joinable via room codes.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">WebGL</span>
+                <span class="tech-badge">JavaScript</span>
+              </div>
+              <div class="project-actions">
+                <div class="white-button">
+                  <a href="https://bokan96.github.io/VillagePillage/" target="_blank" data-en="Play Demo"
+                    data-sr="Igraj demo">Play Demo</a>
+                </div>
+              </div>
             </div>
-            <div class="stat-pill">
-              <i class="fa fa-server"></i>
-              <strong>12+</strong> <span data-en="Servers Hosted" data-sr="Servera hostovano">Servers Hosted</span>
-            </div>
-          </div>
-          <p data-en="Created game modifications and custom maps using Lua scripting, starting at age 14. Work gained significant traction and was hosted on over a dozen community servers. Became an official USGN modder, learning the fundamentals of game logic, player engagement, and iterative design."
-            data-sr="Kreirao modifikacije igara i prilagođene mape koristeći Lua skriptovanje, počevši sa 14 godina. Rad je stekao značajnu popularnost i bio je hostovan na više od desetak servera zajednice. Postao zvanični USGN moder, učeći osnove logike igara, angažovanja igrača i iterativnog dizajna.">
-            Created game modifications and custom maps using Lua scripting, starting at age 14. Work gained significant
-            traction and was hosted on over a dozen community servers. Became an official USGN modder, learning the
-            fundamentals of game logic, player engagement, and iterative design.</p>
-          <a href="#snowball-fight-gallery" class="inline-gallery-link">
-            <i class="fa fa-image"></i>
-            <span data-en="View Snowball Fight Gallery" data-sr="Pogledaj galeriju borbe grudvama">View Snowball Fight
-              Gallery</span>
-          </a>
-          <div class="tech-stack">
-            <span class="tech-badge">Lua</span>
-            <span class="tech-badge">Level Design</span>
-            <span class="tech-badge" data-en="QA & Iterative Design" data-sr="QA i iterativni dizajn">QA & Iterative
-              Design</span>
-          </div>
-          <div class="white-button" style="margin-top: 15px;">
-            <a href="https://www.unrealsoftware.de/profile.php?userid=19233" target="_blank" data-en="My USGN Profile"
-              data-sr="Moj USGN profil">My USGN Profile</a>
-          </div>
-        </div>
+          </article>
 
-        <!-- Automation Tools -->
-        <div class="project-card reveal-card">
-          <h4><i class="fa fa-magic"></i> <span data-en="Unity Automation Toolkit"
-              data-sr="Unity Automation alati">Unity
-              Automation Toolkit</span></h4>
-          <p data-en="Developed internal Unity tools at Replai to automate video production and asset processing workflows. The weekend prototype impressed leadership and led to the creation of a dedicated Unity team. Tools process client assets (images, sounds, videos) and generate game-ready content automatically."
-            data-sr="Razvio interne Unity alate u Replai-u za automatizaciju video produkcije i obrade sredstava. Vikend prototip impresionirao je rukovodstvo i doveo do stvaranja posvećenog Unity tima. Alati obrađuju klijentska sredstva (slike, zvukove, video zapise) i automatski generišu sadržaj spreman za igru.">
-            Developed internal Unity tools at Replai to automate video production and asset processing workflows. The
-            weekend prototype impressed leadership and led to the creation of a dedicated Unity team. Tools process
-            client assets (images, sounds, videos) and generate game-ready content automatically.</p>
-          <div class="tech-stack">
-            <span class="tech-badge">Unity</span>
-            <span class="tech-badge">C#</span>
-            <span class="tech-badge" data-en="Automation" data-sr="Automatizacija">Automation</span>
-            <span class="tech-badge" data-en="Pipeline Tools" data-sr="Pipeline alati">Pipeline Tools</span>
-          </div>
-        </div>
+          <!-- Trifacto -->
+          <article class="project-card reveal-card">
+            <a class="project-thumb" href="assets/images/trifacto.jpg" data-lightbox="projects"
+              data-title="Trifacto: digital adaptation of an original physical board game">
+              <img src="assets/images/trifacto.jpg" alt="Trifacto" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h4><i class="fa fa-android"></i> Trifacto</h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-refresh fa-spin"></i>
+                  <strong>In Development</strong> <span data-en="Active Progress" data-sr="Aktivan rad">Active
+                    Progress</span>
+                </div>
+              </div>
+              <p data-en="A digital adaptation of an original physical board game designed by myself. The project represents a full evolution of game design, transitioning from hand-drawn paper prototypes to laminated physical cards, and finally to a polished Android implementation. Inspired by tactical depth, it offers a competitive 2-player area-control experience."
+                data-sr="Digitalna adaptacija originalne društvene igre koju sam sam dizajnirao. Projekat predstavlja punu evoluciju dizajna igre, prelazeći sa ručno crtanih papirnih prototipova na laminirane fizičke karte i konačno na ispoliranu Android implementaciju. Inspirisana taktičkom dubinom, nudi takmičarsko iskustvo kontrole zona za 2 igrača.">
+                A digital adaptation of an original physical board game designed by myself. The project represents a
+                full evolution of game design, transitioning from hand-drawn paper prototypes to laminated physical
+                cards, and finally to a polished Android implementation. Inspired by tactical depth, it offers a
+                competitive 2-player area-control experience.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">Android</span>
+                <span class="tech-badge">Kotlin</span>
+              </div>
+              <div class="project-actions">
+                <div class="white-button">
+                  <a href="https://www.youtube.com/watch?v=KzJlu7ZtGeY" target="_blank" data-en="Watch Demo"
+                    data-sr="Pogledaj demo">Watch Demo</a>
+                </div>
+              </div>
+            </div>
+          </article>
 
+          <!-- Match-3 Games -->
+          <article class="project-card reveal-card">
+            <div class="project-thumb project-thumb--icon" aria-hidden="true"><i class="fa fa-th"></i></div>
+            <div class="project-body">
+              <h4><i class="fa fa-puzzle-piece"></i> <span data-en="Top 10 Match-3 Titles"
+                  data-sr="Top 10 Match-3 igre">Top 10 Match-3 Titles</span></h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-trophy"></i>
+                  <strong>Top 10</strong> <span data-en="Grossing" data-sr="Po zaradi">Grossing</span>
+                </div>
+                <div class="stat-pill">
+                  <i class="fa fa-gamepad"></i>
+                  <strong>Multiple</strong> <span data-en="Titles" data-sr="Naslova">Titles</span>
+                </div>
+              </div>
+              <p data-en="Worked on several Match-3 games that reached high-ranking status on the Play Store. These projects were built in Unity, where I focused on blending complex puzzle logic with smooth meta-game systems. By analyzing playtester feedback and player analytics, I constantly iterated on the mechanics and designed new minigames to keep the gameplay fresh and engaging."
+                data-sr="Radio na nekoliko Match-3 igara koje su ušle u sam vrh po zaradi na Play Store-u. Projekti su rađeni u Unity engine-u, gde sam se fokusirao na spajanje složene puzzle logike sa meta-sistemima. Na osnovu povratnih informacija testera i analitike, stalno sam unapređivao mehanike i dizajnirao nove mini-igre kako bi gameplay ostao zanimljiv.">
+                Worked on several Match-3 games that reached high-ranking status on the Play Store. These projects were
+                built in Unity, where I focused on blending complex puzzle logic with smooth meta-game systems. By
+                analyzing playtester feedback and player analytics, I constantly iterated on the mechanics and designed
+                new minigames to keep the gameplay fresh and engaging.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">Unity</span>
+                <span class="tech-badge">C#</span>
+                <span class="tech-badge" data-en="Analytics-Driven Iteration"
+                  data-sr="Iteracija bazirana na analitici">Analytics-Driven Iteration</span>
+                <span class="tech-badge" data-en="Mini-game Design" data-sr="Dizajn mini-igara">Mini-game Design</span>
+              </div>
+            </div>
+          </article>
 
-        <!-- Translation & Localization -->
-        <div class="project-card reveal-card">
-          <h4><i class="fa fa-globe"></i> <span data-en="Game Localization" data-sr="Lokalizacija igara">Game
-              Localization</span></h4>
-          <div class="card-mini-stats">
-            <div class="stat-pill">
-              <i class="fa fa-check-circle"></i>
-              <strong>512</strong> <span data-en="Validated Translations" data-sr="Validiranih Prevoda">Validated
-                Translations</span>
+          <!-- HaxBo -->
+          <article class="project-card reveal-card">
+            <a class="project-thumb" href="assets/images/hax_ss.jpg" data-lightbox="projects"
+              data-title="HaxBo: 5400+ lines of JavaScript">
+              <img src="assets/images/hax_ss.jpg" alt="HaxBo gameplay" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h4><i class="fa fa-futbol-o"></i> HaxBo - Multiplayer Football Mod</h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-users"></i>
+                  <strong>1,300+</strong> <span data-en="Registered Players" data-sr="Registrovanih igrača">Registered
+                    Players</span>
+                </div>
+                <div class="stat-pill">
+                  <i class="fa fa-line-chart"></i>
+                  <strong>50+</strong> <span data-en="Daily Peak" data-sr="Dnevni vrhunac">Daily Peak</span>
+                </div>
+              </div>
+              <p data-en="Drawing from my background as a professional football player, I developed HaxBo - a comprehensive JavaScript script that modifies the original HaxBall game. It features a custom competitive environment with a solid active player base and high server uptime. I designed and implemented the entire in-game economy, including gambling mechanics, currency systems, and player statistics tracking."
+                data-sr="Inspirisan svojim iskustvom profesionalnog fudbalera, razvio sam HaxBo - sveobuhvatnu JavaScript skriptu koja modifikuje originalnu igru HaxBall. Sadrži prilagođeno takmičarsko okruženje sa velikim brojem aktivnih igrača i stalnim radom servera. Dizajnirao sam i implementirao kompletnu ekonomiju u igri, uključujući mehanike kockanja, sisteme valute i praćenje statistike igrača.">
+                Drawing from my background as a professional football player, I developed HaxBo - a comprehensive
+                JavaScript script that modifies the original HaxBall game. It features a custom competitive environment
+                with a solid active player base and high server uptime. I designed and implemented the entire in-game
+                economy, including gambling mechanics, currency systems, and player statistics tracking.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge" data-en="Cloud Hosting (VPS)" data-sr="Cloud Hosting (VPS)">Cloud Hosting
+                  (VPS)</span>
+                <span class="tech-badge" data-en="Economy Design" data-sr="Dizajn ekonomije">Economy Design</span>
+                <span class="tech-badge" data-en="Community Management" data-sr="Upravljanje zajednicom">Community
+                  Management</span>
+              </div>
             </div>
-            <!-- Removed 1 Game pill -->
-            <div class="stat-pill">
-              <i class="fa fa-desktop"></i>
-              <strong>~20%</strong> <span data-en="UI Translated" data-sr="UI preveden">UI Translated</span>
-            </div>
-          </div>
-          <p data-en="Significant contributor to BoardGameArena.com, responsible for the full localization of Dice Forge and a large portion of the site's interface. Developed a custom automation script that efficiently adapted translations between regional dialects, a solution that was specifically recognized by the BGA staff for its scalability. Also helped localize indie titles such as Slay the Spire, The Curious Expedition and FTL: Faster Than Light."
-            data-sr="Značajan doprinosilac BoardGameArena.com, odgovoran za kompletnu lokalizaciju igre Dice Forge i veliki deo interfejsa sajta. Razvio sam prilagođenu skriptu za automatizaciju koja je efikasno prilagođavala prevode između regionalnih dijalekata, rešenje koje je BGA tim posebno pohvalio zbog skalabilnosti. Takođe sam pomogao u lokalizaciji indie naslova kao što su Slay the Spire, The Curious Expedition i FTL: Faster Than Light.">
-            Significant contributor to BoardGameArena.com, responsible for the full localization of Dice Forge and a
-            large
-            portion of the site's interface. Developed a custom automation script that efficiently adapted translations
-            between regional dialects, a solution that was specifically recognized by the BGA staff for its scalability.
-            Also helped localize indie titles such as Slay the Spire, The Curious Expedition and FTL: Faster Than Light.
-          </p>
-          <div class="tech-stack">
-            <span class="tech-badge" data-en="Localization" data-sr="Lokalizacija">Localization</span>
-            <span class="tech-badge" data-en="Translation" data-sr="Prevođenje">Translation</span>
-            <span class="tech-badge" data-en="Automation" data-sr="Automatizacija">Automation</span>
-          </div>
-          <div class="white-button" style="margin-top: 15px;">
-            <a href="https://boardgamearena.com/player?id=84822087" target="_blank" data-en="BGA Profile"
-              data-sr="BGA profil">BGA Profile</a>
-          </div>
-        </div>
+          </article>
 
-        <!-- SnD Pick Tool -->
-        <div class="project-card reveal-card">
-          <h4><i class="fa fa-cubes"></i> SnD Pick Tool</h4>
-          <div class="card-mini-stats">
-            <div class="stat-pill">
-              <i class="fa fa-users"></i>
-              <strong>Community</strong> <span data-en="Requested" data-sr="Zatraženo">Requested</span>
+          <!-- CS2D Mods -->
+          <article class="project-card reveal-card">
+            <a class="project-thumb" href="assets/images/cs2d_grudvanje.jpg" data-lightbox="projects"
+              data-title="Snowball Fight: first published game mod in Lua">
+              <img src="assets/images/cs2d_grudvanje.jpg" alt="CS2D Snowball Fight mod" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h4><i class="fa fa-wrench"></i> <span data-en="CS2D Mods & Maps" data-sr="CS2D Modovi i mape">CS2D Mods
+                  & Maps</span> <span class="verified-tag"><i class="fa fa-check-circle"></i> USGN Official</span></h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-download"></i>
+                  <strong>1,000+</strong> <span data-en="Downloads" data-sr="Preuzimanja">Downloads</span>
+                </div>
+                <div class="stat-pill">
+                  <i class="fa fa-server"></i>
+                  <strong>12+</strong> <span data-en="Servers Hosted" data-sr="Servera hostovano">Servers Hosted</span>
+                </div>
+              </div>
+              <p data-en="Created game modifications and custom maps using Lua scripting, starting at age 14. Work gained significant traction and was hosted on over a dozen community servers. Became an official USGN modder, learning the fundamentals of game logic, player engagement, and iterative design."
+                data-sr="Kreirao modifikacije igara i prilagođene mape koristeći Lua skriptovanje, počevši sa 14 godina. Rad je stekao značajnu popularnost i bio je hostovan na više od desetak servera zajednice. Postao zvanični USGN moder, učeći osnove logike igara, angažovanja igrača i iterativnog dizajna.">
+                Created game modifications and custom maps using Lua scripting, starting at age 14. Work gained
+                significant traction and was hosted on over a dozen community servers. Became an official USGN modder,
+                learning the fundamentals of game logic, player engagement, and iterative design.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">Lua</span>
+                <span class="tech-badge">Level Design</span>
+                <span class="tech-badge" data-en="QA & Iterative Design" data-sr="QA i iterativni dizajn">QA &
+                  Iterative Design</span>
+              </div>
+              <div class="project-actions">
+                <div class="white-button">
+                  <a href="https://www.unrealsoftware.de/profile.php?userid=19233" target="_blank"
+                    data-en="My USGN Profile" data-sr="Moj USGN profil">My USGN Profile</a>
+                </div>
+              </div>
             </div>
-            <div class="stat-pill">
-              <i class="fa fa-check-circle"></i>
-              <strong>Public</strong> <span data-en="Release" data-sr="Izdanje">Release</span>
+          </article>
+
+          <!-- Automation Tools -->
+          <article class="project-card reveal-card">
+            <div class="project-thumb project-thumb--icon" aria-hidden="true"><i class="fa fa-cogs"></i></div>
+            <div class="project-body">
+              <h4><i class="fa fa-magic"></i> <span data-en="Unity Automation Toolkit"
+                  data-sr="Unity Automation alati">Unity Automation Toolkit</span></h4>
+              <p data-en="Developed internal Unity tools at Replai to automate video production and asset processing workflows. The weekend prototype impressed leadership and led to the creation of a dedicated Unity team. Tools process client assets (images, sounds, videos) and generate game-ready content automatically."
+                data-sr="Razvio interne Unity alate u Replai-u za automatizaciju video produkcije i obrade sredstava. Vikend prototip impresionirao je rukovodstvo i doveo do stvaranja posvećenog Unity tima. Alati obrađuju klijentska sredstva (slike, zvukove, video zapise) i automatski generišu sadržaj spreman za igru.">
+                Developed internal Unity tools at Replai to automate video production and asset processing workflows.
+                The weekend prototype impressed leadership and led to the creation of a dedicated Unity team. Tools
+                process client assets (images, sounds, videos) and generate game-ready content automatically.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">Unity</span>
+                <span class="tech-badge">C#</span>
+                <span class="tech-badge" data-en="Automation" data-sr="Automatizacija">Automation</span>
+                <span class="tech-badge" data-en="Pipeline Tools" data-sr="Pipeline alati">Pipeline Tools</span>
+              </div>
             </div>
-          </div>
-          <p data-en="Specialized tool built to keep the game Slice & Dice fresh after 2 years of daily play. Automatically analyzes save files to identify play patterns, then generates custom hero pools that buff underused heroes and nerf overused ones - forcing strategic variety. Originally personal, released publicly by community request."
-            data-sr="Specijalizovan alat napravljen da održi igru Slice & Dice svežom nakon 2 godine svakodnevnog igranja. Automatski analizira fajlove sačuvane igre, identifikuje obrasce igre i generiše prilagođene grupe heroja koje pojačavaju ređe korišćene, a slabe previše korišćene heroje - što forsira stratešku raznovrsnost. Prvobitno lični alat, javno objavljen na zahtev zajednice.">
-            Specialized tool built to keep the game Slice & Dice fresh after 2 years of daily play. Automatically
-            analyzes save files to identify play patterns, then generates custom hero pools that buff underused heroes
-            and
-            nerf overused ones - forcing strategic variety. Originally personal, released publicly by community request.
-          </p>
-          <a href="#snd-pick-tool-gallery" class="inline-gallery-link">
-            <i class="fa fa-image"></i>
-            <span data-en="View Tool Preview" data-sr="Pogledaj pregled alata">View Tool Preview</span>
-          </a>
-          <div class="tech-stack">
-            <span class="tech-badge">JavaScript</span>
-            <span class="tech-badge">JSON</span>
-          </div>
-          <div class="white-button" style="margin-top: 15px;">
-            <a href="https://github.com/Bokan96/snd-autobalance" target="_blank" data-en="View on GitHub"
-              data-sr="Pogledaj na GitHub-u">View on GitHub</a>
-          </div>
+          </article>
+
+          <!-- Translation & Localization -->
+          <article class="project-card reveal-card">
+            <a class="project-thumb" href="assets/images/prevod4.jpg" data-lightbox="projects"
+              data-title="Dice Forge: full Serbian localization on BoardGameArena">
+              <img src="assets/images/prevod4.jpg" alt="Dice Forge localization" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h4><i class="fa fa-globe"></i> <span data-en="Game Localization" data-sr="Lokalizacija igara">Game
+                  Localization</span></h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-check-circle"></i>
+                  <strong>512</strong> <span data-en="Validated Translations" data-sr="Validiranih Prevoda">Validated
+                    Translations</span>
+                </div>
+                <div class="stat-pill">
+                  <i class="fa fa-desktop"></i>
+                  <strong>~20%</strong> <span data-en="UI Translated" data-sr="UI preveden">UI Translated</span>
+                </div>
+              </div>
+              <p data-en="Significant contributor to BoardGameArena.com, responsible for the full localization of Dice Forge and a large portion of the site's interface. Developed a custom automation script that efficiently adapted translations between regional dialects, a solution that was specifically recognized by the BGA staff for its scalability. Also helped localize indie titles such as Slay the Spire, The Curious Expedition and FTL: Faster Than Light."
+                data-sr="Značajan doprinosilac BoardGameArena.com, odgovoran za kompletnu lokalizaciju igre Dice Forge i veliki deo interfejsa sajta. Razvio sam prilagođenu skriptu za automatizaciju koja je efikasno prilagođavala prevode između regionalnih dijalekata, rešenje koje je BGA tim posebno pohvalio zbog skalabilnosti. Takođe sam pomogao u lokalizaciji indie naslova kao što su Slay the Spire, The Curious Expedition i FTL: Faster Than Light.">
+                Significant contributor to BoardGameArena.com, responsible for the full localization of Dice Forge and a
+                large portion of the site's interface. Developed a custom automation script that efficiently adapted
+                translations between regional dialects, a solution that was specifically recognized by the BGA staff for
+                its scalability. Also helped localize indie titles such as Slay the Spire, The Curious Expedition and
+                FTL: Faster Than Light.</p>
+              <div class="tech-stack">
+                <span class="tech-badge" data-en="Localization" data-sr="Lokalizacija">Localization</span>
+                <span class="tech-badge" data-en="Translation" data-sr="Prevođenje">Translation</span>
+                <span class="tech-badge" data-en="Automation" data-sr="Automatizacija">Automation</span>
+              </div>
+              <div class="project-actions">
+                <div class="white-button">
+                  <a href="https://boardgamearena.com/player?id=84822087" target="_blank" data-en="BGA Profile"
+                    data-sr="BGA profil">BGA Profile</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- SnD Pick Tool -->
+          <article class="project-card reveal-card">
+            <a class="project-thumb" href="assets/images/SnDPickDemo.png" data-lightbox="projects"
+              data-title="SnD Pick Tool: autobalancing Slice & Dice hero pools">
+              <img src="assets/images/SnDPickDemo.png" alt="Slice & Dice Pick Tool" loading="lazy" />
+            </a>
+            <div class="project-body">
+              <h4><i class="fa fa-cubes"></i> SnD Pick Tool</h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-users"></i>
+                  <strong>Community</strong> <span data-en="Requested" data-sr="Zatraženo">Requested</span>
+                </div>
+                <div class="stat-pill">
+                  <i class="fa fa-check-circle"></i>
+                  <strong>Public</strong> <span data-en="Release" data-sr="Izdanje">Release</span>
+                </div>
+              </div>
+              <p data-en="Specialized tool built to keep the game Slice & Dice fresh after 2 years of daily play. Automatically analyzes save files to identify play patterns, then generates custom hero pools that buff underused heroes and nerf overused ones - forcing strategic variety. Originally personal, released publicly by community request."
+                data-sr="Specijalizovan alat napravljen da održi igru Slice & Dice svežom nakon 2 godine svakodnevnog igranja. Automatski analizira fajlove sačuvane igre, identifikuje obrasce igre i generiše prilagođene grupe heroja koje pojačavaju ređe korišćene, a slabe previše korišćene heroje - što forsira stratešku raznovrsnost. Prvobitno lični alat, javno objavljen na zahtev zajednice.">
+                Specialized tool built to keep the game Slice & Dice fresh after 2 years of daily play. Automatically
+                analyzes save files to identify play patterns, then generates custom hero pools that buff underused
+                heroes and nerf overused ones - forcing strategic variety. Originally personal, released publicly by
+                community request.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">JSON</span>
+              </div>
+              <div class="project-actions">
+                <div class="white-button">
+                  <a href="https://github.com/Bokan96/snd-autobalance" target="_blank" data-en="View on GitHub"
+                    data-sr="Pogledaj na GitHub-u">View on GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- IGG Debloater -->
+          <article class="project-card reveal-card">
+            <div class="project-thumb project-thumb--icon" aria-hidden="true"><i class="fa fa-paint-brush"></i></div>
+            <div class="project-body">
+              <h4><i class="fa fa-scissors"></i> IGG Debloater</h4>
+              <div class="card-mini-stats">
+                <div class="stat-pill">
+                  <i class="fa fa-puzzle-piece"></i>
+                  <strong>Tampermonkey</strong> <span data-en="User Script" data-sr="Korisnička skripta">User
+                    Script</span>
+                </div>
+              </div>
+              <p data-en="A Tampermonkey user script that completely overhauls the UI/UX of a major gaming site. It restructures the game listing into a clean two-column grid, removes the sidebar and ads, moves search to the top, cleans up titles and metadata, lays out game details and system requirements in structured grids, and highlights download links supported by Real-Debrid."
+                data-sr="Tampermonkey skripta koja potpuno menja UI/UX velikog sajta o igrama. Prebacuje listu igara u pregledan raspored od dve kolone, uklanja bočnu traku i reklame, premešta pretragu na vrh, čisti naslove i metapodatke, slaže detalje igre i sistemske zahteve u strukturisane mreže i ističe linkove za preuzimanje koje podržava Real-Debrid.">
+                A Tampermonkey user script that completely overhauls the UI/UX of a major gaming site. It restructures
+                the game listing into a clean two-column grid, removes the sidebar and ads, moves search to the top,
+                cleans up titles and metadata, lays out game details and system requirements in structured grids, and
+                highlights download links supported by Real-Debrid.</p>
+              <div class="tech-stack">
+                <span class="tech-badge">JavaScript</span>
+                <span class="tech-badge">Tampermonkey</span>
+                <span class="tech-badge">DOM & CSS</span>
+              </div>
+              <div class="project-actions">
+                <div class="white-button">
+                  <a href="https://github.com/Bokan96/igg-debloater" target="_blank" data-en="View on GitHub"
+                    data-sr="Pogledaj na GitHub-u">View on GitHub</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
         </div>
       </div>
     </section>
@@ -809,7 +1036,45 @@
 
         <!-- Gallery Grid -->
         <div class="gallery-grid">
-          <!-- Tools Projects -->
+          <!-- Recent Games -->
+          <div class="gallery-item" data-category="programming" id="flip-tap-gallery">
+            <img src="assets/images/flip-tap.jpg" alt="Flip Tap" loading="lazy" />
+            <div class="gallery-overlay">
+              <h4>Flip Tap</h4>
+              <p data-en="Simultaneous-planning card battle" data-sr="Kartaška borba sa istovremenim planiranjem">
+                Simultaneous-planning card battle</p>
+              <a href="assets/images/flip-tap.jpg" data-lightbox="gallery"
+                data-title="Flip Tap: plan three moves, reveal, outsmart">
+                <i class="fa fa-search-plus"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="programming" id="vassal-gallery">
+            <img src="assets/images/vassal.jpg" alt="Vassal" loading="lazy" />
+            <div class="gallery-overlay">
+              <h4>Vassal</h4>
+              <p data-en="Tactical card game vs AI" data-sr="Taktička kartaška igra protiv AI">Tactical card game vs AI
+              </p>
+              <a href="assets/images/vassal.jpg" data-lightbox="gallery"
+                data-title="Vassal: win the loyalty of nine noble houses">
+                <i class="fa fa-search-plus"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="programming" id="untangle-gallery">
+            <img src="assets/images/untangle.jpg" alt="Untangle" loading="lazy" />
+            <div class="gallery-overlay">
+              <h4>Untangle</h4>
+              <p data-en="Planarity graph puzzle" data-sr="Zagonetka sa planarnim grafovima">Planarity graph puzzle</p>
+              <a href="assets/images/untangle.jpg" data-lightbox="gallery"
+                data-title="Untangle: drag the dots until no lines cross">
+                <i class="fa fa-search-plus"></i>
+              </a>
+            </div>
+          </div>
+
           <!-- Tools Projects -->
           <div class="gallery-item" data-category="tools" id="snd-pick-tool-gallery">
             <img src="assets/images/SnDPickDemo.png" alt="Slice & Dice Pick Tool" loading="lazy" />
@@ -884,12 +1149,12 @@
 
           <!-- Programming Projects -->
           <div class="gallery-item" data-category="programming" id="build-order-gallery">
-            <img src="assets/images/build order promo.png" alt="Build Order" loading="lazy" />
+            <img src="assets/images/build-order.jpg" alt="Build Order" loading="lazy" />
             <div class="gallery-overlay">
               <h4 data-en="Build Order" data-sr="Build Order">Build Order</h4>
               <p data-en="Perfect-Information Strategy" data-sr="Strategija sa savršenim informacijama">
                 Perfect-Information Strategy</p>
-              <a href="assets/images/build order promo.png" data-lightbox="gallery"
+              <a href="assets/images/build-order.jpg" data-lightbox="gallery"
                 data-title="A 2-player strategy game about timing, resource management, and breaking defenses.">
                 <i class="fa fa-search-plus"></i>
               </a>
@@ -909,11 +1174,11 @@
           </div>
 
           <div class="gallery-item" data-category="programming" id="trifacto-gallery">
-            <img src="assets/images/TriFactoDemo.png" alt="Trifacto" loading="lazy" />
+            <img src="assets/images/trifacto.jpg" alt="Trifacto" loading="lazy" />
             <div class="gallery-overlay">
               <h4>Trifacto</h4>
               <p data-en="Android board game" data-sr="Android društvena igra">Android board game</p>
-              <a href="assets/images/TriFactoDemo.png" data-lightbox="gallery"
+              <a href="assets/images/trifacto.jpg" data-lightbox="gallery"
                 data-title="Digital adaptation of an original physical board game">
                 <i class="fa fa-search-plus"></i>
               </a>

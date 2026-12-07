@@ -54,21 +54,21 @@
             { text: "end" },
             { text: " ", prompt: true }
         ],
-        village: [
-            { text: "// VillagePillage.js (WebGL Logic)", class: "text-comment" },
-            { text: "class VillageManager {", class: "text-purple" },
-            { text: "  constructor(resources) {", class: "text-blue" },
-            { text: "    this.food = resources.food;" },
-            { text: "    this.wood = resources.wood;" },
-            { text: "    this.population = 0;" },
-            { text: "  }" },
+        // Excerpt of github.com/Bokan96/untangle/blob/05845f6d8d4c515f2179207077d42226e6ddb719/game.js#L43-L69
+        untangle: [
+            { text: "// untangle/game.js (Crossing detection)", class: "text-comment" },
+            { text: "function orient(p, q, r) {", class: "text-purple" },
+            { text: "  return (q.x - p.x) * (r.y - p.y) - (q.y - p.y) * (r.x - p.x);" },
+            { text: "}", class: "text-purple" },
             { text: " " },
-            { text: "  update(dt) {", class: "text-blue" },
-            { text: "    // Production cycle", class: "text-comment" },
-            { text: "    this.food += this.farms * PRODUCTION_RATE * dt;" },
-            { text: "    if (this.food > STORAGE_CAP) this.triggerEvent('overflow');" },
-            { text: "    this.render();" },
-            { text: "  }" },
+            { text: "function crosses(l, m) {", class: "text-purple" },
+            { text: "  const { a, b } = l;", class: "text-blue" },
+            { text: "  const { a: c, b: d } = m;", class: "text-blue" },
+            { text: "  // ...shared-endpoint case omitted", class: "text-comment" },
+            { text: "  const o1 = orient(a, b, c), o2 = orient(a, b, d);" },
+            { text: "  const o3 = orient(c, d, a), o4 = orient(c, d, b);" },
+            { text: "  if (o1 * o2 < 0 && o3 * o4 < 0) return true;", class: "text-green" },
+            { text: "  // ...collinear overlap checks omitted", class: "text-comment" },
             { text: "}", class: "text-purple" },
             { text: " ", prompt: true }
         ]
@@ -249,8 +249,8 @@
 
         const btn2 = document.createElement('button');
         btn2.className = 'terminal-option-btn';
-        btn2.textContent = "VillagePillage.js";
-        btn2.onclick = () => loadSnippet('village');
+        btn2.textContent = "untangle.js";
+        btn2.onclick = () => loadSnippet('untangle');
 
         optionsDiv.appendChild(btn1);
         optionsDiv.appendChild(btn2);
